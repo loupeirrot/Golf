@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bilan swing + plan 1 mois — Drive/Fer</title>
+  <style>
+    :root{--bg:#0b1220;--card:#121b2e;--txt:#e9eefc;--muted:#a8b3d6;--accent:#7aa2ff;--ok:#7CFFB2;--bad:#FF8A8A;--warn:#FFD27A;}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;line-height:1.45;background:linear-gradient(180deg,#0b1220,#060a12);color:var(--txt);padding:24px;}
+    .wrap{max-width:980px;margin:0 auto;}
+    h1{font-size:22px;margin:0 0 6px;}
+    .date{color:var(--muted);margin:0 0 18px;}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px;}
+    @media(min-width:900px){.grid{grid-template-columns:1fr 1fr;}}
+    .card{background:rgba(18,27,46,.92);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.25);}
+    h2{font-size:16px;margin:0 0 10px;letter-spacing:.2px}
+    h3{font-size:13px;margin:14px 0 6px;color:var(--muted);text-transform:uppercase;letter-spacing:.9px}
+    ul{margin:8px 0 0 18px;padding:0}
+    li{margin:6px 0}
+    .tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;margin-left:8px;border:1px solid rgba(255,255,255,.12);color:var(--muted)}
+    .ok{color:var(--ok)} .bad{color:var(--bad)} .warn{color:var(--warn)}
+    .kpi{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+    .pill{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);padding:10px 12px;border-radius:12px;min-width:180px}
+    .pill b{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+    .pill span{font-size:14px}
+    .note{color:var(--muted);font-size:13px;margin-top:10px}
+    .hr{height:1px;background:rgba(255,255,255,.08);margin:14px 0}
+    .focus{border-left:3px solid var(--accent);padding-left:12px}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+    .checkbox li{list-style:none;margin-left:-18px}
+    .checkbox input{transform:translateY(1px);margin-right:10px}
+    .small{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Bilan swing (Drive + Fer) & Plan de travail sur 1 mois</h1>
+    <p class="date">Date : <span class="mono">2026-01-15</span> — Revue prévue : <span class="mono">2026-02-15</span></p>
+
+    <div class="card">
+      <h2>Résumé ultra simple (à relire avant practice / parcours)</h2>
+      <div class="kpi">
+        <div class="pill"><b>Problème principal</b><span class="bad">Face de club ouverte</span></div>
+        <div class="pill"><b>Problème associé</b><span class="warn">Chemin extérieur → intérieur (over the top)</span></div>
+        <div class="pill"><b>Symptôme</b><span class="warn">Chicken wing (coude gauche replie trop tôt)</span></div>
+        <div class="pill"><b>Objectif 1 mois</b><span class="ok">Fade léger → balle droite / dispersion réduite</span></div>
+      </div>
+      <p class="note">Important : le chicken wing est surtout une <b>conséquence</b> (face ouverte + séquence bras dominants). On corrige la cause → le bras se replace.</p>
+    </div>
+
+    <div class="grid" style="margin-top:14px;">
+      <div class="card">
+        <h2>Points positifs</h2>
+        <ul>
+          <li class="ok">Posture globalement solide (inclinaison correcte, base athlétique).</li>
+          <li class="ok">Amplitude OK au backswing, potentiel de distance présent (~200 m cohérent).</li>
+          <li class="ok">Équilibre global bon (finish stable, pas de chute).</li>
+          <li class="ok">Au fer : contact balle-sol plutôt correct (moins pénalisé qu’au driver).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Points négatifs (causes du slice / fade)</h2>
+        <ul>
+          <li class="bad"><b>Face ouverte</b> à l’impact (poignet gauche qui “casse” / club qui reste ouvert).</li>
+          <li class="warn"><b>Chemin trop extérieur → intérieur</b> (descente “par-dessus”, club arrive à l’extérieur).</li>
+          <li class="warn"><b>Bras dominants</b> : le haut du corps démarre trop tôt, hanches pas assez en avance.</li>
+          <li class="warn">Driver : tendance à frapper un peu descendant → favorise le slice + réduit la distance.</li>
+          <li class="warn"><b>Chicken wing</b> : coude gauche replie trop tôt après impact (symptôme).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h2>Priorités (ordre à respecter)</h2>
+      <div class="focus">
+        <h3>1) Face de club (priorité absolue)</h3>
+        <ul>
+          <li>But : arrêter de “laisser la face ouverte”.</li>
+          <li>Sensation : <b>poignet gauche plus plat</b> à l’impact, face plus “square”.</li>
+          <li>Repère : accepter des balles qui partent <b>un peu à gauche</b> au practice (bon signe).</li>
+        </ul>
+
+        <h3>2) Chemin intérieur → extérieur</h3>
+        <ul>
+          <li>But : arrêter de “couper” la balle.</li>
+          <li>Sensation : le club descend <b>près de la cuisse droite</b>, pas au-dessus.</li>
+        </ul>
+
+        <h3>3) Séquence bas → haut</h3>
+        <ul>
+          <li>But : <b>les hanches déclenchent</b> avant les bras.</li>
+          <li>Sensation : “je tourne et je transfère, les bras suivent”.</li>
+        </ul>
+
+        <h3>4) Driver : angle d’attaque</h3>
+        <ul>
+          <li>Tee un peu plus haut, balle un peu plus en avant.</li>
+          <li>Sensation : frapper la balle <b>en remontant</b>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top:14px;">
+      <div class="card">
+        <h2>Drills (les 4 essentiels)</h2>
+
+        <h3>Drill A — “Obstacle à l’extérieur” (chemin)</h3>
+        <ul>
+          <li>Place un headcover/bouteille <b>à l’extérieur</b> de la balle.</li>
+          <li>Objectif : passer <b>par l’intérieur</b> sans toucher l’obstacle.</li>
+        </ul>
+
+        <h3>Drill B — Pause en haut (séquence)</h3>
+        <ul>
+          <li>Monte, marque une <b>pause</b>, démarre uniquement avec les <b>hanches</b>.</li>
+          <li>10 swings lents → puis 10 balles.</li>
+        </ul>
+
+        <h3>Drill C — “Servir le plateau” (anti chicken wing)</h3>
+        <ul>
+          <li>Demi-swing.</li>
+          <li>Après impact : imagine présenter un plateau, extension <b>50 cm vers la cible</b>.</li>
+          <li>Objectif : éviter le repli du coude gauche juste après la balle.</li>
+        </ul>
+
+        <h3>Drill D — Serviette sous les bras (connexion)</h3>
+        <ul>
+          <li>Serviette/gant sous les bras, swing lent.</li>
+          <li>Objectif : rester connecté (moins “bras dominants”).</li>
+        </ul>
+
+        <p class="note">Règle : si tu te perds, reviens à <b>Face + Chemin</b>. Deux variables, pas plus.</p>
+      </div>
+
+      <div class="card">
+        <h2>Sensations à rechercher</h2>
+        <ul>
+          <li><b>Face :</b> poignet gauche plus plat, sensation de “fermer” légèrement.</li>
+          <li><b>Chemin :</b> club qui descend “derrière”, proche de la cuisse droite.</li>
+          <li><b>Extension :</b> “je lance le club vers la cible 50 cm”.</li>
+          <li><b>Séquence :</b> “hanches puis buste puis bras”.</li>
+          <li><b>Bon signe :</b> balles qui partent un peu plus à gauche qu’avant, fade qui s’atténue.</li>
+        </ul>
+
+        <div class="hr"></div>
+
+        <h2>Erreurs à éviter</h2>
+        <ul>
+          <li class="bad">Se dire “garde le bras gauche tendu” (mauvaise consigne).</li>
+          <li class="bad">Travailler 5 choses à la fois (fatigue = dispersion mentale).</li>
+          <li class="warn">Accélérer avec les bras pour “forcer” la distance.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h2>Routine parcours (anti-perte de repères / anti-fatigue)</h2>
+      <h3>1 seule pensée max (choisir selon le jour)</h3>
+      <ul>
+        <li><b>Option 1 (si slice) :</b> “Face plus square / poignet gauche plat”.</li>
+        <li><b>Option 2 (si pulls/coupes) :</b> “Descends par l’intérieur (cuisse droite)”.</li>
+      </ul>
+
+      <h3>Check rapide à l’adresse (10 secondes)</h3>
+      <ul class="checkbox">
+        <li><label><input type="checkbox">Grip pas trop faible (éviter face ouverte)</label></li>
+        <li><label><input type="checkbox">Balle bien placée (driver un peu en avant)</label></li>
+        <li><label><input type="checkbox">Tempo : 80% (pas de coup de force)</label></li>
+      </ul>
+
+      <h3>Gestion “fatigue”</h3>
+      <ul>
+        <li>Quand ça part à droite : <b>ralentis</b> + pense “face”.</li>
+        <li>Quand ça coupe : <b>ralentis</b> + pense “intérieur”.</li>
+        <li>Si tu doutes : club “safe” (bois/fer), objectif <b>fairway</b> plutôt que distance.</li>
+      </ul>
+
+      <p class="note">But parcours : garder la balle en jeu. Le practice sert à construire le nouveau mouvement.</p>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h2>Journal (à remplir après chaque séance / parcours)</h2>
+      <p class="small">Remplis en 2 minutes. On fera le point dans 1 mois.</p>
+
+      <div class="grid" style="margin-top:10px;">
+        <div class="card" style="background:rgba(255,255,255,.04);">
+          <h3>Les + (ce qui a marché)</h3>
+          <ul class="checkbox">
+            <li><label><input type="checkbox">Moins de slice / fade plus léger</label></li>
+            <li><label><input type="checkbox">Contact plus centré</label></li>
+            <li><label><input type="checkbox">Meilleure direction au fer</label></li>
+            <li><label><input type="checkbox">Plus de fairways touchés</label></li>
+          </ul>
+          <p class="small">Notes : ________________________________</p>
+        </div>
+
+        <div class="card" style="background:rgba(255,255,255,.04);">
+          <h3>Les - (ce qui a coincé)</h3>
+          <ul class="checkbox">
+            <li><label><input type="checkbox">Face encore ouverte</label></li>
+            <li><label><input type="checkbox">Over the top (extérieur → intérieur)</label></li>
+            <li><label><input type="checkbox">Bras dominants / timing</label></li>
+            <li><label><input type="checkbox">Retour du chicken wing</label></li>
+          </ul>
+          <p class="small">Notes : ________________________________</p>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
+      <h3>Ce que je bosse la prochaine fois (choisir 1)</h3>
+      <ul class="checkbox">
+        <li><label><input type="checkbox">Face (poignet gauche plat / face square)</label></li>
+        <li><label><input type="checkbox">Chemin (obstacle extérieur)</label></li>
+        <li><label><input type="checkbox">Séquence (pause en haut)</label></li>
+        <li><label><input type="checkbox">Extension (servir le plateau)</label></li>
+      </ul>
+    </div>
+
+    <p class="note">Rappel : tu as déjà une base solide. Le gros gain sur 1 mois viendra d’un focus strict : <b>Face + Chemin</b>, puis seulement ensuite le reste.</p>
+  </div>
+</body>
+</html>
